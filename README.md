@@ -18,38 +18,44 @@
 
 ### (주) 씨아이테크 · 2026.12 ~ ing
 
-**MyHealth** · AI 통합 건강관리 앱<br>
-<sub>2026.12 ~ ing · 10명</sub>
-- React Native → Flutter 전환 (BLoC / go_router)
-- CGM 혈당 연동 · 혈당 홈 화면 위젯 (iOS / Android) 개발
+- **MyHealth** · AI 통합 건강관리 앱<br>
+  <sub>2026.12 ~ ing · 10명</sub>
+
+  - React Native → Flutter 전환 (BLoC / go_router)
+  - CGM 혈당 연동 · 혈당 홈 화면 위젯 (iOS / Android) 개발
 
 ### (주) 창헬스케어 · 2025.07 ~ 2026.11 (1년 5개월)
 
-**온N창** · B2B 암 케어 서비스 앱 · [App Store](https://apps.apple.com/kr/app/id6763991418) · [Google Play](https://play.google.com/store/apps/details?id=kr.co.ichc.onand)<br>
-<sub>2026.04 ~ 2026.09 · 10명 · 앱 클라이언트 단독 개발</sub>
-- GitHub Actions · fastlane 기반 배포 자동화 구축
+- **온N창** · B2B 암 케어 서비스 앱 · [App Store](https://apps.apple.com/kr/app/id6763991418) · [Google Play](https://play.google.com/store/apps/details?id=kr.co.ichc.onand)<br>
+  <sub>2026.04 ~ 2026.09 · 10명 · 앱 클라이언트 단독 개발</sub>
 
-**웰니스N창** · 만성질환 및 비만 관리 헬스케어 앱 · [App Store](https://apps.apple.com/kr/app/id6753337856) · [Google Play](https://play.google.com/store/apps/details?id=kr.co.ichc.chcwellness)<br>
-<sub>2025.07 ~ 2026.11 · 10명 · 앱 클라이언트 단독 개발</sub>
-- **2.0 리뉴얼:** 주요 화면을 웹뷰 → 네이티브로 전환
-- **구조 전환:** GetX → Riverpod / go_router
+  - GitHub Actions · fastlane 기반 배포 자동화 구축
+
+- **웰니스N창** · 만성질환 및 비만 관리 헬스케어 앱 · [App Store](https://apps.apple.com/kr/app/id6753337856) · [Google Play](https://play.google.com/store/apps/details?id=kr.co.ichc.chcwellness)<br>
+  <sub>2025.07 ~ 2026.11 · 10명 · 앱 클라이언트 단독 개발</sub>
+
+  - **2.0 리뉴얼:** 주요 화면을 웹뷰 → 네이티브로 전환
+  - **구조 전환:** GetX → Riverpod / go_router
 
 ### (주) 두베 · 2022.03 ~ 2025.01 (2년 11개월)
 
-**마이브라운** · 펫 보험 앱 · [App Store](https://apps.apple.com/kr/app/id6740186639) · [Google Play](https://play.google.com/store/apps/details?id=kr.co.mybrown.udada)<br>
-<sub>2024.07 ~ 2025.01 · 20명</sub>
-- **커뮤니티:** 게시글 · 댓글 · 신고, 숏폼 영상 업로드 / 재생
-- **케어:** 펫 케어 기록 · 건강수첩 화면 개발
-- **보험:** 자동갱신 해지 (전자서명) 화면 개발
+- **마이브라운** · 펫 보험 앱 · [App Store](https://apps.apple.com/kr/app/id6740186639) · [Google Play](https://play.google.com/store/apps/details?id=kr.co.mybrown.udada)<br>
+  <sub>2024.07 ~ 2025.01 · 20명</sub>
 
-**LifelogOne** · 블루투스 기기 연동 헬스케어 앱<br>
-<sub>2023.01 ~ 2023.11 · 10명</sub>
-- **의료기기 SDK 연동 (Platform Channel):** Android (혈당계 · 혈압계 · 체성분계 · 체중계), iOS (혈당계 · 혈압계)
-- **연결 예외 처리:** 페어링 · PIN 입력 오류 · 재연결
+  - **커뮤니티:** 게시글 · 댓글 · 신고, 숏폼 영상 업로드 / 재생
+  - **케어:** 펫 케어 기록 · 건강수첩 화면 개발
+  - **보험:** 자동갱신 해지 (전자서명) 화면 개발
 
-**Alioth V2** · Flutter 엔터프라이즈 개발 가이드 템플릿<br>
-<sub>2022.03 ~ 2025.01 · 7명</sub>
-- UI/UX · 푸시 사내 공통 패키지 설계
+- **LifelogOne** · 블루투스 기기 연동 헬스케어 앱<br>
+  <sub>2023.01 ~ 2023.11 · 10명</sub>
+
+  - **의료기기 SDK 연동 (Platform Channel):** Android (혈당계 · 혈압계 · 체성분계 · 체중계), iOS (혈당계 · 혈압계)
+  - **연결 예외 처리:** 페어링 · PIN 입력 오류 · 재연결
+
+- **Alioth V2** · Flutter 엔터프라이즈 개발 가이드 템플릿<br>
+  <sub>2022.03 ~ 2025.01 · 7명</sub>
+
+  - UI/UX · 푸시 사내 공통 패키지 설계
 
 ## Personal
 
