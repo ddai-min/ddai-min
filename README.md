@@ -32,12 +32,12 @@ Flutter 앱 개발과 함께 네이티브(Android / iOS) 유지보수, 배포 �
   |<b>Routing</b>|go_router (Typed Routes) · auto_route|
   |<b>Network</b>|Dio · Retrofit · STOMP (WebSocket) · REST API · json_serializable|
   |<b>Local Storage</b>|Drift · Hive · sqflite · Secure Storage · SharedPreferences|
-  |<b>Auth & Security</b>|소셜 로그인 (Kakao / Naver / Google / Apple) · 생체 인증 · 루팅 · 탈옥 탐지 · 화면 캡처 방지 · AES 암호화 · Supabase RLS · Firestore Security Rules|
-  |<b>Native</b>|Platform Channel (Swift / Kotlin / C++) · WebView 하이브리드 · JS Bridge|
-  |<b>Healthcare</b>|HealthKit · Health Connect · Google Fit 연동 · 만보기 · 건강 측정 기기 연동|
+  |<b>Auth & Security</b>|소셜 로그인 (Kakao / Naver / Google / Apple) · 루팅 · 탈옥 탐지 · 화면 캡처 방지 · AES 암호화 · Supabase RLS · Firestore Security Rules|
+  |<b>Native</b>|Platform Channel (Swift / Kotlin / C++) · WebView 하이브리드 · JS Bridge · 홈 화면 위젯 (WidgetKit / AppWidget)|
+  |<b>Healthcare</b>|HealthKit · Health Connect · Google Fit 연동 · 만보기 · 건강 측정 기기 연동 · 연속혈당측정기(CGM) 연동|
   |<b>Graphics</b>|CustomPainter · fl_chart · Lottie · SVG · Flame|
   |<b>Deployment</b>|GitHub Actions · fastlane (match · TestFlight · Play Console) · FVM · 다중 환경 빌드 · Web 배포 (Firebase Hosting)|
-  |<b>Test</b>|Unit Test · Widget Test · Golden Test|
+  |<b>Test</b>|Unit Test · Widget Test|
 
 <br>
   
@@ -47,18 +47,19 @@ Flutter 앱 개발과 함께 네이티브(Android / iOS) 유지보수, 배포 �
 
   |Period|Company|People|Title|Part|Description|
   |-----|-----|-----|-----|-----|-----|
-  |22.03~25.01(2y 11m)|두베|7|Alioth V2|App Client|Flutter 엔터프라이즈 개발 가이드 템플릿<br>네트워크 · UI/UX · 푸시 · 예외 추적 사내 공통 패키지 설계|
+  |22.03~25.01(2y 11m)|두베|7|Alioth V2|App Client|Flutter 엔터프라이즈 개발 가이드 템플릿<br>UI/UX · 푸시 사내 공통 패키지 설계|
   |23.01~23.11(11m)|두베|10|LifelogOne|App Client|블루투스 기기 연동 헬스케어 앱|
   |24.07~25.01(7m)|두베|20|마이브라운|App Client|펫 보험 앱|
-  |25.07~ing|창헬스케어|10|웰니스N창|App Client|만성질환 및 비만 관리 헬스케어 앱<br>2.0 리뉴얼: 웹뷰 → 네이티브 전환 (건강분석은 웹뷰 브리지)<br>GetX → Riverpod / go_router 마이그레이션|
+  |25.07~26.11(1y 5m)|창헬스케어|10|웰니스N창|App Client|만성질환 및 비만 관리 헬스케어 앱<br>2.0 리뉴얼: 웹뷰 → 네이티브 전환 (건강분석은 웹뷰 브리지)<br>GetX → Riverpod / go_router 마이그레이션|
   |26.04~26.09(6m)|창헬스케어|10|온N창|App Client|B2B 암 케어 서비스 앱<br>GitHub Actions · fastlane 기반 배포 자동화 구축|
+  |26.12~ing|씨아이테크|10|MyHealth|App Client|AI 통합 건강관리 앱<br>React Native → Flutter 전환 (BLoC / go_router)<br>CGM 혈당 연동 · 혈당 홈 화면 위젯 (iOS / Android) 개발|
 
 #### Personal
 
   |Period|Title|Stack|Description|Link|
   |-----|-----|-----|-----|-----|
   |25.03~ing|따이 커뮤니티|Riverpod · Supabase · go_router|게시판 · 실시간 채팅 · 인앱 알림 커뮤니티 앱<br>Firebase → Supabase 전환 · 신고 / 차단 (RLS)|[Repo](https://github.com/ddai-min/ddai_community)|
-  |26.09|따이 클립보드|Riverpod · Drift · Swift · C++|macOS · Windows 클립보드 히스토리 매니저|[Repo](https://github.com/ddai-min/ddai_clipboard)|
+  |26.09|따이 클립보드|Riverpod · Drift · Swift|macOS 클립보드 히스토리 매니저|[Repo](https://github.com/ddai-min/ddai_clipboard)|
   |26.09|따이 홀덤|Flame · Firestore · Firebase Auth|방 코드로 친구와 즐기는 온라인 텍사스 홀덤<br>보안 규칙으로 홀 카드 보호 · 사이드 팟 정산 · 봇 연습 모드|[Play](https://ddai-holdem.web.app) · [Repo](https://github.com/ddai-min/ddai_holdem)|
 
 <br>
@@ -68,16 +69,17 @@ Flutter 앱 개발과 함께 네이티브(Android / iOS) 유지보수, 배포 �
 |Period|Company|Job|
 |------|------|------|
 |2022.03 ~ 2025.01(2y 11m)|(주) 두베|App Developer|    
-|2025.07 ~ ing|(주) 창헬스케어|App Developer|    
+|2025.07 ~ 2026.11(1y 5m)|(주) 창헬스케어|App Developer|    
+|2026.12 ~ ing|(주) 씨아이테크|App Developer|    
 
 <br>
 
 ### Github Stats
   
-![GitHub stats](https://github-readme-stats.vercel.app/api/top-langs?username=ddai-min&layout=compact&langs_count=6&theme=tokyonight)
+![GitHub stats](https://github-stats-extended.vercel.app/api/top-langs?username=ddai-min&layout=compact&langs_count=6&theme=tokyonight)
 
 <br>
 
-[![github stats](https://github-readme-stats.vercel.app/api?username=ddai-min&show_icons=true&theme=tokyonight)](https://github.com/ddai-min/)
+[![github stats](https://github-stats-extended.vercel.app/api?username=ddai-min&show_icons=true&theme=tokyonight)](https://github.com/ddai-min/)
 
 </div>
